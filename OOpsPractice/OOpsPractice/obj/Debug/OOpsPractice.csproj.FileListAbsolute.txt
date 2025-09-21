@@ -1,0 +1,8 @@
+C:\Users\hp\source\repos\OOpsPractice\OOpsPractice\bin\Debug\OOpsPractice.exe.config
+C:\Users\hp\source\repos\OOpsPractice\OOpsPractice\bin\Debug\OOpsPractice.exe
+C:\Users\hp\source\repos\OOpsPractice\OOpsPractice\bin\Debug\OOpsPractice.pdb
+C:\Users\hp\source\repos\OOpsPractice\OOpsPractice\obj\Debug\OOpsPractice.csproj.AssemblyReference.cache
+C:\Users\hp\source\repos\OOpsPractice\OOpsPractice\obj\Debug\OOpsPractice.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\OOpsPractice\OOpsPractice\obj\Debug\OOpsPractice.exe
+C:\Users\hp\source\repos\OOpsPractice\OOpsPractice\obj\Debug\OOpsPractice.pdb
+C:\Users\hp\source\repos\OOpsPractice\OOpsPractice\obj\Debug\OOpsPractice.exe.config
