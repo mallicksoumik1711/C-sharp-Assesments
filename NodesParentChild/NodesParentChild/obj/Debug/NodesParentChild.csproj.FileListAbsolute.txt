@@ -1,0 +1,8 @@
+C:\Users\hp\source\repos\NodesParentChild\NodesParentChild\bin\Debug\NodesParentChild.exe.config
+C:\Users\hp\source\repos\NodesParentChild\NodesParentChild\bin\Debug\NodesParentChild.exe
+C:\Users\hp\source\repos\NodesParentChild\NodesParentChild\bin\Debug\NodesParentChild.pdb
+C:\Users\hp\source\repos\NodesParentChild\NodesParentChild\obj\Debug\NodesParentChild.csproj.AssemblyReference.cache
+C:\Users\hp\source\repos\NodesParentChild\NodesParentChild\obj\Debug\NodesParentChild.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\NodesParentChild\NodesParentChild\obj\Debug\NodesParentChild.exe
+C:\Users\hp\source\repos\NodesParentChild\NodesParentChild\obj\Debug\NodesParentChild.pdb
+C:\Users\hp\source\repos\NodesParentChild\NodesParentChild\obj\Debug\NodesParentChild.exe.config

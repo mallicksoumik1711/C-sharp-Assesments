@@ -3,14 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\hp\\source\\repos\\OOpsPractice\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D6F74561-CBF9-44D1-A527-C5130582CFFC}|OOpsPractice\\OOpsPractice.csproj|c:\\users\\hp\\source\\repos\\oopspractice\\oopspractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D6F74561-CBF9-44D1-A527-C5130582CFFC}|OOpsPractice\\OOpsPractice.csproj|solutionrelative:oopspractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|OOpsPractice||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D6F74561-CBF9-44D1-A527-C5130582CFFC}|OOpsPractice\\OOpsPractice.csproj|c:\\users\\hp\\source\\repos\\oopspractice\\oopspractice\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hp\\source\\repos\\OOpsPractice\\OOpsPractice\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:OOpsPractice\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -20,19 +14,15 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "OOpsPractice",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\OOpsPractice\\OOpsPractice\\OOpsPractice.csproj",
-              "RelativeDocumentMoniker": "OOpsPractice\\OOpsPractice.csproj",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\OOpsPractice\\OOpsPractice\\OOpsPractice.csproj",
-              "RelativeToolTip": "OOpsPractice\\OOpsPractice.csproj",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-09-21T15:23:58.245Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
             },
             {
               "$type": "Document",
@@ -42,10 +32,20 @@
               "RelativeDocumentMoniker": "OOpsPractice\\Program.cs",
               "ToolTip": "C:\\Users\\hp\\source\\repos\\OOpsPractice\\OOpsPractice\\Program.cs",
               "RelativeToolTip": "OOpsPractice\\Program.cs",
-              "ViewState": "AgIAAHMAAAAAAAAAAAAAALEAAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAAALoAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-21T14:11:36.735Z",
+              "WhenOpened": "2025-09-23T15:48:08.15Z",
               "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:24:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
             }
           ]
         }

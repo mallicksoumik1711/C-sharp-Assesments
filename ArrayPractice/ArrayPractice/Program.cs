@@ -101,6 +101,7 @@ namespace ArrayPractice
             Console.WriteLine("");
 
             pg.rowWiseSum(matrice);
+            Console.ReadLine();
         }
     }
 }

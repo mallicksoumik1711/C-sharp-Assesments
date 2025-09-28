@@ -12,3 +12,4 @@ C:\Users\hp\source\repos\AssesmentConsoleApp1\AssesmentConsoleApp1\obj\Debug\net
 C:\Users\hp\source\repos\AssesmentConsoleApp1\AssesmentConsoleApp1\obj\Debug\net8.0\AssesmentConsoleApp1.pdb
 C:\Users\hp\source\repos\AssesmentConsoleApp1\AssesmentConsoleApp1\obj\Debug\net8.0\AssesmentConsoleApp1.genruntimeconfig.cache
 C:\Users\hp\source\repos\AssesmentConsoleApp1\AssesmentConsoleApp1\obj\Debug\net8.0\ref\AssesmentConsoleApp1.dll
+C:\Users\hp\source\repos\AssesmentConsoleApp1\AssesmentConsoleApp1\obj\Debug\net8.0\AssesmentConsoleApp1.sourcelink.json

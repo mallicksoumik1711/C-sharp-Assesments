@@ -148,40 +148,43 @@ namespace OOpsPractice
         
         static void Main(string[] args)
         {
-            //Console.WriteLine("Classes and Objects");
-            //Employee emp = new Employee("Some name", 34, 6675);
-            //emp.displayInfo(emp.name, emp.age, emp.id);
+            Console.ReadLine();
+            Console.WriteLine("Classes and Objects");
+            Employee emp = new Employee("Some name", 34, 6675);
+            emp.displayInfo(emp.name, emp.age, emp.id);
 
-            //Dog dog = new Dog();
-            //dog.eat();
-            //dog.barks();
+            Dog dog = new Dog();
+            dog.eat();
+            dog.barks();
 
-            //SmartPhone sm = new SmartPhone();
-            //sm.camera();
-            //sm.fmRadio();
+            SmartPhone sm = new SmartPhone();
+            sm.camera();
+            sm.fmRadio();
 
-            //Cat cat = new Cat();
-            //cat.eats();
-            //cat.sleeps();
+            Cat cat = new Cat();
+            cat.eats();
+            cat.sleeps();
 
-            //CarModel cm = new CarModel();
-            //cm.getAndSetName = "BMW";
-            //cm.getAndSetPrice = 20000;
-            //cm.isDouble = true;
-            //Console.WriteLine(cm.getAndSetName);
-            //Console.WriteLine(cm.getAndSetPrice);
-            //Console.WriteLine(cm.isDouble);
+            CarModel cm = new CarModel();
+            cm.getAndSetName = "BMW";
+            cm.getAndSetPrice = 20000;
+            cm.isDouble = true;
+            Console.WriteLine(cm.getAndSetName);
+            Console.WriteLine(cm.getAndSetPrice);
+            Console.WriteLine(cm.isDouble);
 
-            //MethodOverriding md = new MethodOverriding();
-            //md.greet();
-            //MethodOverriding md1 = new Human1();
-            //md1.greet();
-            //MethodOverriding md2 = new Human2();
-            //md2.greet();
+            MethodOverriding md = new MethodOverriding();
+            md.greet();
+            MethodOverriding md1 = new Human1();
+            md1.greet();
+            MethodOverriding md2 = new Human2();
+            md2.greet();
 
             MethodOverloading ml = new MethodOverloading();
             Console.WriteLine(ml.Add(1,4));
             Console.WriteLine(ml.Add(1, 4, 8));
+
+            Console.ReadLine();
         }
     }
 }

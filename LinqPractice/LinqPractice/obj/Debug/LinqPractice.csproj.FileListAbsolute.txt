@@ -1,0 +1,8 @@
+C:\Users\hp\source\repos\LinqPractice\LinqPractice\bin\Debug\LinqPractice.exe.config
+C:\Users\hp\source\repos\LinqPractice\LinqPractice\bin\Debug\LinqPractice.exe
+C:\Users\hp\source\repos\LinqPractice\LinqPractice\bin\Debug\LinqPractice.pdb
+C:\Users\hp\source\repos\LinqPractice\LinqPractice\obj\Debug\LinqPractice.csproj.AssemblyReference.cache
+C:\Users\hp\source\repos\LinqPractice\LinqPractice\obj\Debug\LinqPractice.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\LinqPractice\LinqPractice\obj\Debug\LinqPractice.exe
+C:\Users\hp\source\repos\LinqPractice\LinqPractice\obj\Debug\LinqPractice.pdb
+C:\Users\hp\source\repos\LinqPractice\LinqPractice\obj\Debug\LinqPractice.exe.config
