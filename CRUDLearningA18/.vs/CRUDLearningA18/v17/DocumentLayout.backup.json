@@ -50,8 +50,7 @@
               "RelativeToolTip": "CRUDLearningA18\\Views\\EmployeeCrud\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-27T16:26:01.011Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-27T16:26:01.011Z"
             },
             {
               "$type": "Document",
@@ -61,7 +60,7 @@
               "RelativeDocumentMoniker": "CRUDLearningA18\\Views\\EmployeeCrud\\Index.cshtml",
               "ToolTip": "C:\\Users\\hp\\source\\repos\\CRUDLearningA18\\CRUDLearningA18\\Views\\EmployeeCrud\\Index.cshtml",
               "RelativeToolTip": "CRUDLearningA18\\Views\\EmployeeCrud\\Index.cshtml",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC8AAAA7AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-09-27T16:11:59.638Z",
               "EditorCaption": ""
@@ -76,8 +75,7 @@
               "RelativeToolTip": "CRUDLearningA18\\Controllers\\StudentCrud.cs",
               "ViewState": "AgIAACIAAAAAAAAAAAAkwC0AAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-27T16:06:52.106Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-27T16:06:52.106Z"
             },
             {
               "$type": "Document",
@@ -89,8 +87,7 @@
               "RelativeToolTip": "CRUDLearningA18\\Controllers\\EmployeeCrud.cs",
               "ViewState": "AgIAACcAAAAAAAAAAAAiwDcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-27T16:05:58.184Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-27T16:05:58.184Z"
             }
           ]
         },
